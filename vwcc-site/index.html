@@ -209,6 +209,11 @@ fieldset.fld { border: 0; margin: 0; padding: 0; }
 .ev h3 { font: 800 clamp(28px, 3.4vw, 40px)/1 var(--display); letter-spacing: -.035em; margin: 6px 0 0; }
 .ev .meta { color: var(--grey); }
 .ev .btns { margin-top: 12px; }
+.ev img.ev-poster { object-fit: contain; background: #d3d6dd; }
+.posters { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.posters a { display: block; border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; background: #d3d6dd; }
+.posters img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; transition: transform .3s; }
+.posters a:hover img { transform: scale(1.03); }
 .past-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
 .past-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 26px; display: grid; gap: 8px; min-width: 0; }
 .past-card .when { font: 700 14px/1 var(--body); color: var(--gold-text); }
@@ -244,6 +249,7 @@ footer .wrap { align-items: flex-start; }
   nav .wrap { position: relative; }
   .ev, .contact { grid-template-columns: minmax(0, 1fr); }
   .past-grid { grid-template-columns: minmax(0, 1fr); }
+  .posters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 520px) { .contact form { grid-template-columns: minmax(0, 1fr); } }
 .soon-badge { display: inline-flex; align-items: center; gap: 8px; font: 700 13px/1 var(--body); background: var(--card-2); color: var(--white); border: 1px solid var(--line); padding: 9px 13px; border-radius: 999px; margin-bottom: 16px; }
@@ -445,7 +451,7 @@ footer .wrap { align-items: flex-start; }
   <section style="padding-top:48px">
     <div class="wrap">
       <div class="ev">
-        <img src="https://static.wixstatic.com/media/c989fb_557709f4fce9491d8b0da314dbc865ec~mv2.jpg" alt="Crowd at a VWCC card show">
+        <img class="ev-poster" src="https://static.wixstatic.com/media/c989fb_cb3c2d30a1544332bb51b6b43eb951b3~mv2.jpg" alt="Cards for Care charity card show poster, run by Helping Hearts Youth Foundation and Vancouver Westside Collectibles Convention">
         <div class="ev-body">
           <span class="ev-badge">Next show</span>
           <h3>Cards for Care: Charity Card Show</h3>
@@ -457,6 +463,14 @@ footer .wrap { align-items: flex-start; }
             <a class="btn" style="background:var(--card-2);color:var(--white)" href="https://www.google.com/maps/search/?api=1&amp;query=8240+Fraser+St+Vancouver+BC" target="_blank" rel="noopener">Directions</a>
           </div>
         </div>
+      </div>
+      <h2 style="margin-top:80px">Event posters</h2>
+      <p class="sub" style="margin-bottom:24px">Cards for Care, Sunday, January 3. Tap a poster to see it full size.</p>
+      <div class="posters">
+        <a href="https://static.wixstatic.com/media/c989fb_cb3c2d30a1544332bb51b6b43eb951b3~mv2.jpg" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="https://static.wixstatic.com/media/c989fb_cb3c2d30a1544332bb51b6b43eb951b3~mv2.jpg" alt="Cards for Care charity card show poster, run by Helping Hearts Youth Foundation and Vancouver Westside Collectibles Convention"></a>
+        <a href="https://static.wixstatic.com/media/c989fb_fb323b953c0547408dd1ca49bb9d45ed~mv2.jpg" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="https://static.wixstatic.com/media/c989fb_fb323b953c0547408dd1ca49bb9d45ed~mv2.jpg" alt="At the show: Sunday, January 3, 2027, 11 AM to 6 PM at Fraserview Hall, 8240 Fraser Street, Vancouver. Free entry. Vendor tables full of Pokémon cards, One Piece and Yu-Gi-Oh!, and charity raffle prizes"></a>
+        <a href="https://static.wixstatic.com/media/c989fb_b49054b03e4d4e1cabd860bdec82a10b~mv2.jpg" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="https://static.wixstatic.com/media/c989fb_b49054b03e4d4e1cabd860bdec82a10b~mv2.jpg" alt="Money: 100% of the profit from the show goes to charity, including environmental change, standing with the marginalized, youth academics and care package making"></a>
+        <a href="https://static.wixstatic.com/media/c989fb_90ef93fe421f4d8880efe947b6b699cf~mv2.jpg" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="https://static.wixstatic.com/media/c989fb_90ef93fe421f4d8880efe947b6b699cf~mv2.jpg" alt="Who are we: Cards for Care is run by VWCC and Helping Hearts Youth Foundation, bringing collectors, vendors and charity work together"></a>
       </div>
       <h2 style="margin-top:80px">Past shows</h2>
       <div class="past-grid">
